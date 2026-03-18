@@ -17,37 +17,7 @@
 .u-section-1 .u-image-3 {
   width: 551px;
   height: 195px;
-  margin: -635px 195px 0 auto;
-}
-
-.u-section-1 .u-image-4 {
-  width: 181px;
-  height: 300px;
-  margin: 452px auto 0 261px;
-}
-
-.u-section-1 .u-image-5 {
-  width: 249px;
-  height: 300px;
-  margin: -300px auto 0 0;
-}
-
-.u-section-1 .u-image-6 {
-  width: 181px;
-  height: 300px;
-  margin: 14px auto 0 0;
-}
-
-.u-section-1 .u-image-7 {
-  width: 198px;
-  height: 300px;
-  margin: -300px auto 0 196px;
-}
-
-.u-section-1 .u-image-8 {
-  width: 300px;
-  height: 300px;
-  margin: -300px auto 60px 409px;
+  margin: -635px 195px 60px auto;
 }
 
 @media (max-width: 1199px) {
@@ -62,30 +32,6 @@
 
   .u-section-1 .u-image-3 {
     margin-top: 474px;
-  }
-
-  .u-section-1 .u-image-4 {
-    margin-top: 1034px;
-    margin-right: 400px;
-  }
-
-  .u-section-1 .u-image-5 {
-    margin-right: 403px;
-  }
-
-  .u-section-1 .u-image-6 {
-    margin-top: -600px;
-    margin-right: 396px;
-    margin-left: auto;
-  }
-
-  .u-section-1 .u-image-7 {
-    margin-top: 320px;
-  }
-
-  .u-section-1 .u-image-8 {
-    margin-top: 20px;
-    margin-right: 400px;
   }
 }
 
@@ -106,27 +52,6 @@
   .u-section-1 .u-image-3 {
     margin-top: 20px;
     margin-right: 169px;
-  }
-
-  .u-section-1 .u-image-4 {
-    margin-top: 1694px;
-    margin-right: 420px;
-  }
-
-  .u-section-1 .u-image-5 {
-    margin-right: auto;
-    margin-left: 268px;
-  }
-
-  .u-section-1 .u-image-6 {
-    margin-right: auto;
-    margin-left: 363px;
-  }
-
-  .u-section-1 .u-image-8 {
-    margin-top: -923px;
-    margin-right: auto;
-    margin-left: 420px;
   }
 }
 
@@ -149,28 +74,6 @@
     width: 540px;
     height: 191px;
     margin-right: 0;
-  }
-
-  .u-section-1 .u-image-4 {
-    margin-top: 1704px;
-    margin-right: auto;
-    margin-left: 359px;
-  }
-
-  .u-section-1 .u-image-5 {
-    margin-left: 0;
-  }
-
-  .u-section-1 .u-image-6 {
-    margin-left: 359px;
-  }
-
-  .u-section-1 .u-image-7 {
-    margin-left: 1392px;
-  }
-
-  .u-section-1 .u-image-8 {
-    margin-left: 300px;
   }
 }
 
@@ -200,27 +103,6 @@
     margin-right: initial;
     margin-left: initial;
     width: auto;
-  }
-
-  .u-section-1 .u-image-4 {
-    margin-top: 2251px;
-    margin-left: 1100px;
-  }
-
-  .u-section-1 .u-image-5 {
-    margin-left: 1450px;
-  }
-
-  .u-section-1 .u-image-6 {
-    margin-left: 1100px;
-  }
-
-  .u-section-1 .u-image-7 {
-    margin-left: 1592px;
-  }
-
-  .u-section-1 .u-image-8 {
-    margin-left: 1100px;
   }
 }.u-section-2 .u-sheet-1 {
   min-height: 362px;
